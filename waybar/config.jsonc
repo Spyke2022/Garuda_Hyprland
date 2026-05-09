@@ -1,0 +1,25 @@
+// ============================================================
+// Garuda Hyprland Tools - Configuracao Waybar (modulos extras)
+// ============================================================
+//
+// Adicione estes modulos a sua configuracao do Waybar existente.
+//
+// No seu ~/.config/waybar/config.jsonc, adicione ao array "modules-left":
+//   "custom/forensics", "custom/productivity"
+//
+// E adicione estas definicoes de modulos:
+//
+{
+    "custom/forensics": {
+        "format": " Forense",
+        "tooltip": "Menu de Ferramentas Forenses",
+        "on-click": "python3 ~/.local/share/garuda-hyprland-tools/garuda-waybar-launcher.py forensics",
+        "on-click-right": "kitty --title 'Forense Digital' -- python3 ~/.local/share/garuda-hyprland-tools/garuda-forensics-menu.py"
+    },
+    "custom/productivity": {
+        "format": " Produtividade",
+        "tooltip": "Menu de Ferramentas de Produtividade",
+        "on-click": "python3 ~/.local/share/garuda-hyprland-tools/garuda-waybar-launcher.py productivity",
+        "on-click-right": "kitty --title 'Produtividade' -- python3 ~/.local/share/garuda-hyprland-tools/garuda-productivity-menu.py"
+    }
+}
